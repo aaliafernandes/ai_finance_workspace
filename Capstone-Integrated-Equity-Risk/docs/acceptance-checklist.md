@@ -16,6 +16,7 @@ These are project-specific acceptance targets, not a substitute for the official
 ## Financial soundness and judgment — 80
 - [x] Document bridge, debt, lease, share, WACC and terminal-value conventions and proposed assumption sensitivity bounds; provide parameterized valuation functions.
 - [ ] Review FCFF, WACC, bridge, dilution, terminal sensitivity, scenario and sizing against independent calculations.
+- [x] Separately implemented Decimal reconstruction matches all five base and downside FCFF values and terminal NOPAT from historical CSV and approved assumptions. Finance lease accounting and independent human verification remain open; see `phase-7b-reconciliation.md`.
 - [ ] Explain margin-of-safety gate, existing position, risk limit and required reduction; disclose simplifications and limitations.
 - [ ] Derive allocation and reduction quantitatively from results and mandate; identify binding limits and distinguish user-selected policy thresholds from computed outputs.
 
