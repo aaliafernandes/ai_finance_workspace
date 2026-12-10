@@ -108,6 +108,7 @@ with valuation:
     st.write('Forecast FY2026–FY2030 FCFF is discounted at a calculated WACC of {:.2%}. The perpetuity uses 2.5% growth and 15% incremental ROIC, implying a 16.67% normalized reinvestment rate.'.format(base['wacc']))
     st.write('Other assumptions: 15% normalized tax; beta 1.20; 4.50% pretax debt-cost proxy; 1% incremental dilution; and an operating-liquidity reserve of 8% of FY2025 revenue. Book debt is a market-value proxy. These are judgments, not verified future outcomes.')
     st.write('FY2031 normalized operating profit is reduced by growth / ROIC before terminal value is calculated. FY2030 explicit cash flow is not deducted twice. The immediate transition and terminal-value dependence remain material limitations.')
+    st.warning('Finance-lease limitation: the existing values exclude USD 1.230 billion of finance-lease liabilities from financial debt and do not separately reconcile finance-lease reinvestment. A partial debt-and-WACC sensitivity is not a complete accounting correction; the approved valuations remain unchanged.')
     st.write('Sensitivity calculations, holding other inputs fixed:')
     sensitivity = pd.read_csv(ROOT / 'outputs/phase-3-sensitivities.csv')
     case_labels = {'base': 'Base', 'wacc_8pct': 'WACC 8%', 'wacc_10pct': 'WACC 10%',

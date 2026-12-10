@@ -24,6 +24,7 @@ These are project-specific acceptance targets, not a substitute for the official
 - [ ] A stranger starts and operates the Python web app from README in a clean environment.
 - [x] AppTest exercised the application review, failure, shared-price contradiction and reset flows; see `validation/phase-5-app-checks.md`.
 - [x] User reported all four tabs, review gates, shared-price failure, reset and reviewed-comparison JSON download working in the second manual browser test. Other downloads and a clean environment remain unverified.
+- [ ] Complete and document the README-only clean-clone/standalone-Python run; preparation and current limitations are in `../validation/clean-run-preparation.md`.
 - [ ] Guarded load-bearing generative AI, student review, failure behavior, manual fallback and credential-safe configuration work and are documented.
 - [ ] Preserve visible executed output with inputs, date and financial results.
 - [ ] Test simultaneous known mandate breach and unrelated missing evidence: show FAIL and UNVERIFIED separately and withhold approval.
@@ -49,6 +50,7 @@ These are project-specific acceptance targets, not a substitute for the official
 - [ ] Complete consistent memo, validation record, ~800-word launch draft, accessible videos and corrected transcripts; check titles, durations and timestamp index.
 - [ ] Verify exact current Brightspace manifest rows, repository and video access, attachments, receipt and deadline. No Edition A/B submission.
 - [ ] Use accurate first-person ownership in final wording, with truthful AI attribution and only checks actually performed; have the user review personal assertions.
+- [x] Seven personal checks were individually confirmed; Check 7's original explanation and prior AI guidance are disclosed in `../validation/personal-verification-record.md`. The remaining source and clean-environment uncertainties are separate.
 - [ ] Confirm final uploaded recordings against transcripts without adding unspoken statements; record actual video titles, durations, indices and access checks.
 - [ ] Audit README, mandate, app, memo, validation, launch post, videos, transcripts and manifest for consistent values, disclosures and statuses; resolve a discrepancy ledger.
 - [ ] Remove obsolete task notes, placeholders and contradictory completion claims from final deliverables while retaining clearly labeled legitimate history.

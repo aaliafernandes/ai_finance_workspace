@@ -14,14 +14,21 @@ Never place credentials in the repository. `.env.example` contains an empty vari
 
 ## Start on Windows
 
-Install the standard CPython 3.13.15 Windows installer from [python.org](https://www.python.org/downloads/release/python-31315/), including the launcher and venv. In PowerShell:
+Install the standard CPython 3.13.15 Windows installer from [python.org](https://www.python.org/downloads/release/python-31315/), including the launcher and venv. From a clean clone's repository root in PowerShell:
 
 ```powershell
-Set-Location 'C:\Users\ferna\Documents\ai-finance-workspace\Capstone-Integrated-Equity-Risk'
+Set-Location .\Capstone-Integrated-Equity-Risk
 py -3.13 --version
 py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip check
 .\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -B validation/verify_fy2025_transcription.py
+.\.venv\Scripts\python.exe -B validation/independent_forecast_reconstruction.py
+.\.venv\Scripts\python.exe -B validation/independent_check.py
+.\.venv\Scripts\python.exe -B validation/check_ai_reviewed.py
+.\.venv\Scripts\python.exe -B validation/validate_ai_comparison.py
+.\.venv\Scripts\python.exe -B validation/verify_locked_artifact.py
 .\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py
 ```
 
