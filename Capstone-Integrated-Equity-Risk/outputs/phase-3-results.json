@@ -1,0 +1,66 @@
+{
+  "cutoff": "2025-11-03 23:59 America/New_York (proposed; source availability unverified)",
+  "price": 269.05,
+  "base": {
+    "pv_flows": 521697.5109616227,
+    "pv_terminal": 1214836.1074932523,
+    "enterprise_value": 1736533.618454875,
+    "equity_value": 1737003.738454875,
+    "per_share": 116.41341732552532,
+    "terminal_share": 0.6995753463006282,
+    "terminal_roic": 0.15,
+    "next_nopat": 151451.643250602,
+    "normalized_reinvestment": 25241.940541767002,
+    "terminal_fcff": 126209.702708835,
+    "wacc": 0.09192766875289889,
+    "flows": [
+      121993.45372623518,
+      129868.68921468529,
+      136488.56579974707,
+      143032.9208294048,
+      148398.8278303663
+    ],
+    "terminal_nopat": 147757.70073229464,
+    "explicit_final_year_reinvestment": -641.127098071649,
+    "forecast_checks": 5
+  },
+  "downside": {
+    "pv_flows": 415108.0530966572,
+    "pv_terminal": 932237.6243801496,
+    "enterprise_value": 1347345.6774768068,
+    "equity_value": 1347815.797476807,
+    "per_share": 90.33016995644157,
+    "terminal_share": 0.6919067912296748,
+    "terminal_roic": 0.15,
+    "next_nopat": 116220.54962108981,
+    "normalized_reinvestment": 19370.09160351497,
+    "terminal_fcff": 96850.45801757484,
+    "wacc": 0.09192766875289889,
+    "flows": [
+      103617.11536630109,
+      104891.07422431905,
+      107461.74030940745,
+      110150.30974923173,
+      112099.04760541345
+    ],
+    "terminal_nopat": 113385.90206935593,
+    "explicit_final_year_reinvestment": 1286.854463942478,
+    "forecast_checks": 5
+  },
+  "portfolio": {
+    "margin_of_safety": -1.3111597114932125,
+    "gate": "FAIL",
+    "risk_status": "FAIL",
+    "evidence": "UNVERIFIED",
+    "decision_ready": false,
+    "loss_fraction": 0.6642625164228152,
+    "existing_loss_dollars": 132852.50328456305,
+    "risk_cap": 0.0075271445797152415,
+    "max_weight": 0.0075271445797152415,
+    "additional_weight": 0.0,
+    "reduction_weight": 0.01247285542028476,
+    "additional_dollars": 0.0,
+    "reduction_dollars": 124728.5542028476
+  },
+  "warning": "SUPERSEDES prior diagnostic DCF. UNVERIFIED source timing, evidence and transition; scenario is not a recommendation."
+}

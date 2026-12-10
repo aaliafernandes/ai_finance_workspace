@@ -1,0 +1,53 @@
+{
+  "existing_margin": [
+    0.35,
+    0.348,
+    0.345,
+    0.345,
+    0.34
+  ],
+  "reviewed_margin": [
+    0.345,
+    0.343,
+    0.34,
+    0.34,
+    0.335
+  ],
+  "before_downside": 90.33016995644157,
+  "after_downside": 89.26643107129085,
+  "change": -1.0637388851507126,
+  "before_risk": {
+    "margin_of_safety": -1.3111597114932125,
+    "gate": "FAIL",
+    "risk_status": "FAIL",
+    "evidence": "UNVERIFIED",
+    "decision_ready": false,
+    "loss_fraction": 0.6642625164228152,
+    "existing_loss_dollars": 132852.50328456305,
+    "risk_cap": 0.0075271445797152415,
+    "max_weight": 0.0075271445797152415,
+    "additional_weight": 0.0,
+    "reduction_weight": 0.01247285542028476,
+    "additional_dollars": 0.0,
+    "reduction_dollars": 124728.5542028476
+  },
+  "after_risk": {
+    "margin_of_safety": -1.3111597114932125,
+    "gate": "FAIL",
+    "risk_status": "FAIL",
+    "evidence": "UNVERIFIED",
+    "decision_ready": false,
+    "loss_fraction": 0.6682162011845721,
+    "existing_loss_dollars": 133643.24023691443,
+    "risk_cap": 0.007482608160556884,
+    "max_weight": 0.007482608160556884,
+    "additional_weight": 0.0,
+    "reduction_weight": 0.012517391839443117,
+    "additional_dollars": 0.0,
+    "reduction_dollars": 125173.91839443117
+  },
+  "status": "UNVERIFIED: pending full source, review and decision-use checks",
+  "approval": "User approved 0.5 percentage-point replacement on December 10, 2026.",
+  "provenance": "Gemma raw response; source and user review in docs/ai-comparison-record.md.",
+  "scope": "Ordinary AI-reviewed sensitivity, not the Locked Changed-Input Record."
+}

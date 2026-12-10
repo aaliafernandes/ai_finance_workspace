@@ -1,0 +1,71 @@
+statement,line_item,value_usd_millions,fiscal_period,source_id,filing_locator,definition,transformation_or_normalization
+income_statement,products_net_sales,307003,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Net sales from Products as reported,None; reported amount
+income_statement,services_net_sales,109158,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Net sales from Services as reported,None; reported amount
+income_statement,total_net_sales,416161,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Products plus Services net sales,None; published total
+income_statement,products_cost_of_sales,194116,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Cost of Products sales as reported,None; reported amount
+income_statement,services_cost_of_sales,26844,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Cost of Services sales as reported,None; reported amount
+income_statement,total_cost_of_sales,220960,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Total cost of sales,None; published total
+income_statement,gross_margin,195201,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Net sales less cost of sales,None; published total
+income_statement,research_and_development,34550,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,R&D operating expense,None; reported amount
+income_statement,selling_general_and_administrative,27601,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,SG&A operating expense,None; reported amount
+income_statement,total_operating_expenses,62151,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Total R&D plus SG&A,None; published total
+income_statement,operating_income,133050,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Gross margin less operating expenses,None; published total
+income_statement,other_income_expense_net,-321,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Other income/(expense) net; expense is negative,None; reported signed amount
+income_statement,income_before_taxes,132729,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Operating income plus other income/(expense),None; published total
+income_statement,provision_for_income_taxes,20719,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Income-tax provision,None; reported amount
+income_statement,net_income,112010,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.29 Consolidated Statements of Operations,Income before taxes less tax provision,None; published total
+balance_sheet,cash_and_cash_equivalents,35934,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Cash and cash equivalents,None; reported amount
+balance_sheet,current_marketable_securities,18763,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Marketable securities classified current,None; reported amount
+balance_sheet,accounts_receivable_net,39777,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Trade accounts receivable net,None; reported amount
+balance_sheet,vendor_non_trade_receivables,33180,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Vendor non-trade receivables,None; reported amount
+balance_sheet,inventories,5718,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Inventories; FIFO accounting policy,None; reported amount
+balance_sheet,other_current_assets,14585,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Other current assets,None; reported amount
+balance_sheet,total_current_assets,147957,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Total current assets,None; published total
+balance_sheet,noncurrent_marketable_securities,77723,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Marketable securities classified non-current,None; reported amount
+balance_sheet,property_plant_and_equipment_net,49834,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,PP&E net,None; reported amount
+balance_sheet,other_noncurrent_assets,83727,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Other non-current assets,None; reported amount
+balance_sheet,total_noncurrent_assets,211284,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Total non-current assets,None; published total
+balance_sheet,total_assets,359241,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Total assets,None; published total
+balance_sheet,accounts_payable,69860,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Accounts payable,None; reported amount
+balance_sheet,other_current_liabilities,66387,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Other current liabilities; includes current lease liabilities,None; reported amount
+balance_sheet,deferred_revenue,9055,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Deferred revenue,None; reported amount
+balance_sheet,commercial_paper,7979,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Commercial paper,None; reported amount
+balance_sheet,current_term_debt,12350,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Term debt due within one year,None; reported amount
+balance_sheet,total_current_liabilities,165631,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Total current liabilities,None; published total
+balance_sheet,noncurrent_term_debt,78328,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Term debt non-current,None; reported amount
+balance_sheet,other_noncurrent_liabilities,41549,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Other non-current liabilities; includes non-current lease liabilities,None; reported amount
+balance_sheet,total_noncurrent_liabilities,119877,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Total non-current liabilities,None; published total
+balance_sheet,total_liabilities,285508,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Total liabilities,None; published total
+balance_sheet,common_stock_and_additional_paid_in_capital,93568,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Common stock and APIC,None; reported amount
+balance_sheet,accumulated_deficit,-14264,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Accumulated deficit,None; reported signed amount
+balance_sheet,accumulated_other_comprehensive_loss,-5571,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Accumulated other comprehensive loss,None; reported signed amount
+balance_sheet,total_shareholders_equity,73733,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Total shareholders equity,None; published total
+balance_sheet,total_liabilities_and_shareholders_equity,359241,2025-09-27,AAPL-2025-10K,Form 10-K p.31 Consolidated Balance Sheets,Total liabilities plus shareholders equity,None; published total
+cash_flow,beginning_cash_cash_equivalents_and_restricted_cash,29943,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Beginning cash cash equivalents and restricted cash,None; reported amount
+cash_flow,net_income,112010,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Net income,None; reported amount
+cash_flow,depreciation_and_amortization,11698,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Depreciation and amortization noncash addback,None; reported amount
+cash_flow,share_based_compensation_expense,12863,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Share-based compensation noncash addback,None; reported amount
+cash_flow,other_operating_adjustments,-89,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Other operating adjustments; reported signed amount,None; reported signed amount
+cash_flow,change_in_accounts_receivable_net,-6682,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Operating cash-flow effect of accounts receivable,None; reported signed amount
+cash_flow,change_in_vendor_non_trade_receivables,-347,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Operating cash-flow effect of vendor non-trade receivables,None; reported signed amount
+cash_flow,change_in_inventories,1400,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Operating cash-flow effect of inventories,None; reported signed amount
+cash_flow,change_in_other_assets,-9197,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Operating cash-flow effect of other current and non-current assets,None; reported signed amount
+cash_flow,change_in_accounts_payable,902,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Operating cash-flow effect of accounts payable,None; reported signed amount
+cash_flow,change_in_other_liabilities,-11076,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Operating cash-flow effect of other current and non-current liabilities,None; reported signed amount
+cash_flow,cash_generated_by_operating_activities,111482,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Cash generated by operating activities,None; published total
+cash_flow,purchases_of_marketable_securities,-24407,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Investing cash flow; purchases,None; reported signed amount
+cash_flow,proceeds_from_maturities_of_marketable_securities,40907,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Investing cash flow; maturities,None; reported amount
+cash_flow,proceeds_from_sales_of_marketable_securities,12890,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Investing cash flow; sales,None; reported amount
+cash_flow,capital_expenditures,-12715,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Payments for acquisition of PP&E,None; reported signed amount
+cash_flow,other_investing_cash_flow,-1480,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Other investing activities,None; reported signed amount
+cash_flow,cash_generated_by_investing_activities,15195,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Cash generated by investing activities,None; published total
+cash_flow,payments_for_taxes_related_to_net_share_settlement,-5960,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Financing cash flow; tax withholding on equity awards,None; reported signed amount
+cash_flow,dividends_paid,-15421,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Payments for dividends and dividend equivalents,None; reported signed amount
+cash_flow,repurchases_of_common_stock,-90711,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Financing cash flow; share repurchases,None; reported signed amount
+cash_flow,proceeds_from_issuance_of_term_debt_net,4481,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Financing cash flow; term debt issuance net,None; reported amount
+cash_flow,repayments_of_term_debt,-10932,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Financing cash flow; term debt repayments,None; reported signed amount
+cash_flow,net_commercial_paper_cash_flow,-2032,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Financing cash flow; net commercial paper proceeds/(repayments),None; reported signed amount
+cash_flow,other_financing_cash_flow,-111,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Other financing activities,None; reported signed amount
+cash_flow,cash_used_in_financing_activities,-120686,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Cash used in financing activities,None; published total
+cash_flow,increase_in_cash_cash_equivalents_and_restricted_cash,5991,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Net increase in cash cash equivalents and restricted cash,None; published total
+cash_flow,ending_cash_cash_equivalents_and_restricted_cash,35934,FY2025 ended 2025-09-27,AAPL-2025-10K,Form 10-K p.33 Consolidated Statements of Cash Flows,Ending cash cash equivalents and restricted cash,None; published total

@@ -1,0 +1,8 @@
+{
+  "source_id": "APPLE10K-P24",
+  "quote": "Products gross margin percentage decreased during 2025 compared to 2024",
+  "claim": "The products gross margin percentage was lower in 2025 than in 2024.",
+  "driver": "products_gross_margin",
+  "direction": "down",
+  "uncertainty": "low"
+}
