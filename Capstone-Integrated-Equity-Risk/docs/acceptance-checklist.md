@@ -8,6 +8,7 @@ These are project-specific acceptance targets, not a substitute for the official
 
 ## Data integrity and traceability — 60
 - [x] Record the historical cutoff and preserve a limited source observation extract, data dictionary and manifest with retrieval dates and caveats.
+- [x] Seventy FY2025 statement rows were checked against a separate AI-assisted 10-K transcription; see `validation/verify_fy2025_transcription.py`. Independent human source verification and historical market-data timing remain open.
 - [ ] Preserve eligible source records, publication/retrieval dates, locators, units, transformations and cutoff.
 - [ ] Block inconsistent dates or price bases; distinguish assumptions, historical facts and hypothetical results.
 - [ ] For each material input record source observation or labeled judgment, as-of and availability dates, units, definition, transformations and reproducible lineage; review licensing and methodology. Block missing required evidence.
@@ -34,6 +35,7 @@ These are project-specific acceptance targets, not a substitute for the official
 - [ ] Test WACC, growth, bridge and downside sensitivity; demonstrate cross-component contradiction or shared-input failure and STOP behavior.
 - [ ] Preserve a documented challenged/corrected AI output and substantive evidence check.
 - [ ] Complete student's independently authored AI-off prediction and pre-run commit, AI-closed experiment, outputs, reconciliation, decision effect and diagnosis.
+- [x] Prediction preserved in pre-run commit; user reported an AI-closed run. Downloaded JSON was preserved and checked against the saved approved baseline and prediction, including full-precision reconciliation. Separate AI-assisted analysis and the application snapshot timing limitation are recorded in `validation/locked-changed-input-post-experiment.md`; original runtime state and AI-off status are not independently established by the artifact.
 - [ ] Record clean-run procedure and outcome, dependencies and reproducibility limitations.
 - [ ] Preserve actual material AI prompts and outputs, verification, corrections and the user's authentic reflection; compare two independent AI systems on the same task and evidence and document disagreements, verification and the user's judgment.
 - [x] Preserve the shared prompt and two actual user-supplied AI outputs; validate quotations/schema and record the user's substantive uncertainty qualification. See `ai-comparison-record.md`.
@@ -52,5 +54,7 @@ These are project-specific acceptance targets, not a substitute for the official
 - [ ] Keep Video 1 focused on research/AI checks, Video 2 on technical ownership and validation, and Video 3 on the committee decision and live system.
 
 Detailed feedback-to-evidence mapping: `project-2-feedback-corrective-actions.md`. The approved financial assumptions have been implemented; remaining evidence and corrective-action items are tracked there. Phase 6 preparation is documented in `phase-6-locked-experiment-guide.md`; the independent prediction and experiment remain pending.
+
+**Current status:** the prior sentence about the prediction and experiment being pending is superseded. The pre-run prediction and user-reported AI-closed experiment exist; the downloaded JSON has been preserved and reconciled. The application snapshot postdates the reported run, and final evidence/communication tasks remain open. See `final-source-financial-audit.md` and `../validation/locked-changed-input-post-experiment.md`.
 
 Capstone videos: 6, 10 and 8 minute maximums; Video 3 opens with a live system demonstration. Written parts are Markdown in `docs/` and the same files are attached in Brightspace. The course architecture says 14 manifest rows including launch draft and AI file/function pointer; exact template and any ranked tiers remain to be verified in Brightspace. Sources checked December 9, 2026: https://raw.githubusercontent.com/CinderZhang/FIN43900-Fall2026/main/projects/capstone-integrated-financial-analysis-system.md and https://raw.githubusercontent.com/CinderZhang/FIN43900-Fall2026/main/projects/major-project-student-checklist.md .

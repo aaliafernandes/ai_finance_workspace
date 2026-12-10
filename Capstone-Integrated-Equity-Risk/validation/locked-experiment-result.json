@@ -1,0 +1,50 @@
+{
+  "existing_margin": [
+    0.35,
+    0.348,
+    0.345,
+    0.345,
+    0.34
+  ],
+  "reviewed_margin": [
+    0.345,
+    0.36,
+    0.34,
+    0.34,
+    0.335
+  ],
+  "before_downside": 90.33016995644157,
+  "after_downside": 89.50615024255649,
+  "change": -0.8240197138850789,
+  "before_risk": {
+    "margin_of_safety": -1.3111597114932125,
+    "gate": "FAIL",
+    "risk_status": "FAIL",
+    "evidence": "UNVERIFIED",
+    "decision_ready": false,
+    "loss_fraction": 0.6642625164228152,
+    "existing_loss_dollars": 132852.50328456305,
+    "risk_cap": 0.0075271445797152415,
+    "max_weight": 0.0075271445797152415,
+    "additional_weight": 0.0,
+    "reduction_weight": 0.01247285542028476,
+    "additional_dollars": 0.0,
+    "reduction_dollars": 124728.5542028476
+  },
+  "after_risk": {
+    "margin_of_safety": -1.3111597114932125,
+    "gate": "FAIL",
+    "risk_status": "FAIL",
+    "evidence": "UNVERIFIED",
+    "decision_ready": false,
+    "loss_fraction": 0.6673252174593701,
+    "existing_loss_dollars": 133465.04349187404,
+    "risk_cap": 0.007492598614864158,
+    "max_weight": 0.007492598614864158,
+    "additional_weight": 0.0,
+    "reduction_weight": 0.012507401385135841,
+    "additional_dollars": 0.0,
+    "reduction_dollars": 125074.01385135841
+  },
+  "status": "UNVERIFIED: pending full source, review and decision-use checks"
+}

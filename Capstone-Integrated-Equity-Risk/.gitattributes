@@ -1,0 +1,2 @@
+# Preserve the downloaded evidence byte-for-byte on checkout across platforms.
+validation/locked-experiment-result.json -text

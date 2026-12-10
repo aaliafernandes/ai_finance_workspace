@@ -1,2 +1,4 @@
 # Target interpreter: CPython 3.13.15. Install and cold-run validation remains pending.
 streamlit==1.66.0
+pandas==3.0.6
+altair==6.3.0
