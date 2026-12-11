@@ -62,6 +62,8 @@ class AppInteractionTests(unittest.TestCase):
         self.assertIn('USD 10 million', text)
         self.assertIn('USD 200,000', text)
         self.assertIn('USD 50,000', text)
+        self.assertIn('Additional-purchase eligibility: **BLOCKED**', text)
+        self.assertIn('Committee assessment: **CONDITIONAL**', text)
         self.assertIn('Reference price', [x.label for x in app.metric])
         self.assertEqual(list(app.dataframe[0].value.columns), ['Scenario', 'Value / share', 'Enterprise value', 'WACC', 'Terminal growth', 'Terminal ROIC', 'Operating reserve'])
         for label in ('Load saved Gemma response', 'Load validated Claude JSON'):

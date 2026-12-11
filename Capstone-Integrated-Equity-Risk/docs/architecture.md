@@ -1,12 +1,12 @@
 # Planned architecture and financial contract
 
-Status: design only; no application or calculation has been implemented or tested.
+**Historical design record:** The application and financial calculations have since been implemented. Current behavior and test results are in [pre-recording technical validation](../validation/phase-2-status-and-visible-output.md); the original design language below records the plan and does not describe current completion status.
 
 1. A source gate admits identified material published no later than the after-close cutoff. Preserve source, publication and retrieval dates, units, and locators. Exclude later filings and document hindsight risk.
 2. Purdue GenAI Studio proposes structured claims linking eligible source passages to named operating drivers. Validate the schema, source IDs, locators, dates and numeric claims. The student reviews the passage, accepts, corrects or rejects the interpretation, and independently selects any numerical assumption. Invalid, unavailable or unreviewed required evidence blocks decision-ready output. Record prompt, model/version when exposed, date, output, disposition and a substantive challenge. If API access fails, the course permits the exact prompt, pasted output and validation manual protocol; its result remains subject to the same checks.
 3. Corporate module computes FCFF, WACC, enterprise value, equity bridge, base and downside per-share values, and sensitivities. The reviewed evidence affects a documented driver or downside scenario; no AI-created numeric assumption passes automatically.
 4. Investment module receives the same dated reference price, base value and downside value, plus mandate inputs. It evaluates valuation eligibility, scenario loss, direct-position cap, existing holding and any required reduction. Missing, inconsistent, stale or invalid material inputs yield STOP/UNVERIFIED, not a recommendation.
-5. Interface and visible output present inputs, sources, assumptions, as-of date, results, failures, limitations and both student-owned decisions: investment action and system approval/revision/deferral/rejection. No final decision is prescribed here.
+5. Interface and visible output present inputs, sources, assumptions, as-of date, results, failures, limitations and both student-owned decisions: investment action and system approval/revision/deferral/rejection. The subsequently approved decision is in [the memo](decision-memo.md).
 
 ## Calculation contract
 
@@ -18,4 +18,4 @@ Shared-price and as-of consistency is a hard contract. A deliberate mismatched p
 
 ## Planned layout
 
-`docs/` planning and eventual decision/validation records; `data/raw/` immutable source extracts with provenance; `data/processed/` documented derived inputs; `src/` finance, evidence and risk modules; `app/` web entry point; `tests/` independent and boundary checks; `outputs/` visible executed results; `validation/` evidence including the future locked record. These are planned destinations, not claims they already exist. No execution date or prediction has been selected.
+`docs/` planning and decision/validation records; `data/raw/` source extracts with provenance; `data/processed/` documented derived inputs; `src/` finance, evidence and risk modules; `app/` web entry point; `tests/` independent and boundary checks; `outputs/` visible executed results; `validation/` evidence including the locked record. The subsequent prediction and experiment are documented in [the post-experiment record](../validation/locked-changed-input-post-experiment.md).

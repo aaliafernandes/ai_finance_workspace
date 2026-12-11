@@ -1,5 +1,7 @@
 # Actual AI comparison and review — December 9–10, 2026
 
+**Subsequent status:** The separate locked changed-input experiment was later completed as reported in [the post-experiment record](../validation/locked-changed-input-post-experiment.md). The ordinary AI-reviewed sensitivity in this record is distinct from that experiment.
+
 The exact common prompt is `docs/ai-comparison-prompt.txt` and includes the source excerpt. The user reports two independent manual-fallback calls without either system seeing the other's response. The exact original responses as supplied by the user are retained in `data/raw/ai-purdue-gemma-response.txt` and `data/raw/ai-claude-sonnet-response.txt`; no key or credential is recorded.
 
 | System and reported date | Raw response validation | Source and substantive review |

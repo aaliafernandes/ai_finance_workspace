@@ -1,6 +1,6 @@
 # Reuse and phased implementation plan
 
-No existing project file is to be edited or overwritten. Future reuse should be reviewed, attributed and copied or adapted inside this project; no claim of validation transfers automatically.
+**Historical planning record:** The approved assumptions, financial engine, manual AI comparison and locked experiment have since been completed to the scopes documented in [validation and AI use](validation-and-ai-use.md). The planning language below preserves the original plan; it is not the current status. No validation is inherited merely by reusing earlier work.
 
 | Existing source | Function or component | Planned treatment |
 | --- | --- | --- |

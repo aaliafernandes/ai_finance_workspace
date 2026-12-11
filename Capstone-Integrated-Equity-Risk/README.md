@@ -1,14 +1,26 @@
 # Integrated Equity Valuation and Portfolio Risk Decision System
 
-**AI use:** I used OpenAI Codex to assist with planning, development and documentation, and Purdue GenAI Studio and Claude for the evidence comparison documented in the AI record.
+**AI use:** I used ChatGPT for planning, explanations and review; OpenAI Codex for planning, development and documentation; and Purdue GenAI Studio and Claude for the evidence comparison documented in the AI record.
 
 **Ownership and purpose:** I own the analysis and decisions. This is educational coursework, not investment advice.
 
-**Status: Financial and manual-AI prototype.** Conditional scenario outputs and an application exist, but source timing, final documentation and an isolated clean run remain unverified. No final investment recommendation exists.
+**Status: Financial and manual-AI prototype.** Conditional outputs and my approved committee recommendation exist; a same-machine clean-clone run has been partially verified. Source timing, remaining clean-run interactions and submission checks remain open.
 
-The planned system connects an Apple FCFF valuation and evidence-reviewed downside scenario to a hypothetical direct-equity position and portfolio-risk check. It uses a November 3, 2025 after-close information cutoff and does not assume execution at that close. See [mandate](docs/mandate.md), [architecture](docs/architecture.md), [data and valuation work](docs/data-and-valuation.md), [reuse and plan](docs/implementation-plan.md), and [acceptance checklist](docs/acceptance-checklist.md).
+This system connects an Apple valuation and evidence-reviewed downside scenario to a hypothetical direct-equity position and portfolio-risk check. Its information cutoff is November 3, 2025, 11:59 p.m. Eastern; it does not assume execution at that day's close.
+
+## Start here
+
+- [Decision memo](docs/decision-memo.md) — my conditional portfolio action, system disposition and reversal triggers.
+- [Executed results](outputs/committee-executed-results.md) — inputs, computed values, status and limitations without running code.
+- [Validation and AI use](docs/validation-and-ai-use.md) — my checks and reflections, actual AI comparison, locked experiment, sensitivities and reproducibility.
+- [Launch post](docs/launch-post.md) — the project story and what I learned.
+- [Submission manifest](docs/submission-manifest.md) — locations, recording requirements and access status.
+
+For supporting evidence, see the [mandate](docs/mandate.md), [source manifest](docs/source-manifest.md), [AI comparison](docs/ai-comparison-record.md), [locked experiment](validation/locked-changed-input-post-experiment.md) and [combined sensitivity](validation/combined-downside-sensitivity.md). `docs/` also retains clearly labeled earlier planning and audit history; the primary records above are the starting point. Source extracts and model outputs are in `data/` and `outputs/`, application code in `app/` and `src/`, tests in `tests/`, and supporting checks in `validation/`.
 
 The five-year investment horizon is distinct from the immediate hypothetical repricing to downside intrinsic value. I selected a zero cash scenario return.
+
+The [visible executed results](outputs/committee-executed-results.md) show the approved historical baseline, inputs, separate statuses, conditional committee recommendation and limitations without running code. Generate a fresh report with `python -B src/generate_visible_results.py`; it recomputes the approved baseline and checks saved reference outputs, and does not run the locked experiment.
 
 Never place credentials in the repository. `.env.example` contains an empty variable name only. The local ignore file excludes environment files, but ignore rules do not protect secrets that have already been tracked. Before any future commit, inspect staged files and scan for secrets without displaying them.
 
@@ -32,10 +44,10 @@ py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py
 ```
 
-Open the local URL printed by Streamlit, ordinarily `http://localhost:8501`. If the launcher selects a different 3.13 patch, invoke the installed 3.13.15 executable explicitly. The exact dependency installation and clean virtual-environment run remain **unverified**: the available workspace interpreter lacks `venv`. See [Python setup](docs/windows-python-setup.md). No API key is needed for the manual fallback.
+Open the local URL printed by Streamlit; it may select a different port if 8501 is occupied. A same-machine local clone at commit `a723f1e92b0ede8421744a5504ba720eb4767d2a` was tested with Python 3.13.17, rather than the recommended 3.13.15: dependency installation, `pip check`, the automated checks and a two-tab manual launch passed. The other tabs and downloads were not retested in that clean clone, and 3.13.15 and a separate-machine/remote-clone cold run remain unverified. Direct packages are pinned; pip resolves transitive dependencies. See [clean-run record](validation/clean-run-preparation.md) and [Python setup](docs/windows-python-setup.md). No API key is needed for the manual fallback.
 
 ## Operate and interpret
 
 Start at **Committee overview** for mandate, separate valuation/risk/evidence statuses and downloadable results. **Valuation & sensitivity** explains the DCF and permits a CSV download. **AI evidence review** displays the filing excerpt; load saved Gemma or extracted Claude JSON, or paste JSON manually. Loading does not verify or approve anything: verify the source and independently approve the margin inputs before calculating. The five inputs replace the previous downside path once; changing them clears the previous comparison. Use **Reset to approved case** to clear the review and restore the approved margin path. A conflicting portfolio reference price stops output until reconciled. **Sources & limitations** lists timing, source and modeling restrictions.
 
-The [AI comparison](docs/ai-comparison-record.md) records actual responses, review, approved margin adjustment and reproducible output. It is not the locked changed-input record. The model is educational and conditional: it is not an executable-price study, a probability forecast or a final committee recommendation.
+The [AI comparison](docs/ai-comparison-record.md) records actual responses, review, approved margin adjustment and reproducible output. It is not the locked changed-input record. My [committee recommendation](docs/decision-memo.md) is conditional; the model is educational and is not an executable-price study or probability forecast.

@@ -1,2 +1,6 @@
 # Local portable runtime used to execute coursework scripts; not coursework source.
 .tools/
+
+# Separate capstone reproduction checkout and local Python environment.
+/capstone-clean-test/
+/Capstone-Integrated-Equity-Risk/.venv/

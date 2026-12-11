@@ -38,9 +38,9 @@ def stop_detail(exc):
 
 
 st.title('Integrated Equity Valuation and Portfolio Risk Decision System')
-st.write('**AI use:** I used Purdue GenAI Studio, Claude, and Codex for evidence review and development; checks are documented in the AI comparison record.')
+st.write('**AI use:** I used ChatGPT for planning, explanations and review; Codex for development; and Purdue GenAI Studio and Claude for the evidence comparison documented in the AI record.')
 st.write('**Ownership and purpose:** I own the analysis and decisions. This educational project is not investment advice.')
-st.warning('Historical analysis: evidence readiness is UNVERIFIED. No committee recommendation or execution is implied.')
+st.warning('Historical analysis: evidence readiness is UNVERIFIED. The committee recommendation is conditional; no execution or system approval is implied.')
 st.sidebar.header('Controls')
 st.sidebar.button('Reset to approved case', on_click=reset)
 price = st.sidebar.number_input('Portfolio reference price (USD/share)', min_value=0.01, value=PRICE, step=0.01, key='ref_price')
@@ -64,7 +64,7 @@ with overview:
     st.subheader('Mandate and decision context')
     st.write('The hypothetical portfolio is USD 10 million: an existing USD 200,000 Apple position (2%) and 98% cash. The maximum direct Apple allocation is 5%; the minimum base-case margin of safety is 15%; and the scenario-loss budget is 0.5% of initial portfolio value (USD 50,000).')
     st.write('The investment horizon is five years. The downside is a separate immediate hypothetical repricing to downside intrinsic value; cash earns 0% in that scenario.')
-    st.subheader('Three separate checks')
+    st.subheader('Separate decision checks')
     a, b, c = st.columns(3)
     if risk['gate'] == 'FAIL':
         a.error('Valuation eligibility: FAIL')
@@ -75,6 +75,7 @@ with overview:
     else:
         b.success('Scenario risk compliance: PASS')
     c.warning('Evidence readiness: UNVERIFIED')
+    st.write(f"Additional-purchase eligibility: **{risk['purchase_eligibility']}**. Committee assessment: **CONDITIONAL**; evidence limits and committee approval remain necessary. A failed purchase gate does not prevent a decision to freeze or reduce a holding.")
     st.subheader('Approved historical scenario · November 3, 2025')
     r1 = st.columns(4)
     r1[0].metric('Reference price', f'USD {PRICE:.2f}/share')
@@ -95,9 +96,11 @@ with overview:
     loss_chart = pd.DataFrame({'Measure': ['Existing position scenario loss', 'Portfolio loss budget'], 'USD': [risk['existing_loss_dollars'], 50000]})
     st.altair_chart(alt.Chart(loss_chart).mark_bar(size=22).encode(x=alt.X('USD:Q', title='USD', axis=alt.Axis(tickCount=4, grid=False, format='~s')), y=alt.Y('Measure:N', sort=None, title=None), color=alt.Color('Measure:N', legend=None), tooltip=['Measure', alt.Tooltip('USD:Q', format=',.0f')]).properties(height=150), width='stretch')
     st.caption('Immediate hypothetical repricing of the existing 2% position; 0% cash return. This is not a probability or maximum possible loss.')
-    st.info('A failed valuation gate freezes additional purchases and calls for review of the existing holding. A scenario-loss breach is shown independently. The final action and system disposition remain my decisions.')
-    saved = (ROOT / 'outputs/ai-reviewed-comparison.json').read_text(encoding='utf-8')
-    st.download_button('Download approved scenario results (JSON)', saved, file_name='ai-reviewed-comparison.json', mime='application/json')
+    st.info('My approved recommendation is to freeze purchases and conditionally reduce the position, deferring execution pending evidence and committee approval; I recommend revising the system before decision use.')
+    saved = json.loads((ROOT / 'outputs/ai-reviewed-comparison.json').read_text(encoding='utf-8'))
+    export = {'context': 'Approved historical scenario; no trade execution or system approval',
+              'current_risk_and_purchase_status': risk, 'original_saved_comparison': saved}
+    st.download_button('Download approved scenario results (JSON)', json.dumps(export, indent=2), file_name='approved-scenario-results.json', mime='application/json')
 
 with valuation:
     st.subheader('Corporate valuation')
@@ -169,7 +172,7 @@ with ai:
         right.metric('Interactive downside value per share', f"USD {result['after_downside']:.2f}", f"{result['change']:.2f} USD")
         for label, key in [('Before', 'before_risk'), ('After', 'after_risk')]:
             item = result[key]
-            st.write(f"{label}: loss USD {item['existing_loss_dollars']:,.2f}; risk cap {item['risk_cap']:.3%}; hypothetical reduction USD {item['reduction_dollars']:,.2f}; risk {item['risk_status']}; evidence {item['evidence']}.")
+            st.write(f"{label}: loss USD {item['existing_loss_dollars']:,.2f}; risk cap {item['risk_cap']:.3%}; hypothetical reduction USD {item['reduction_dollars']:,.2f}; valuation {item['gate']}; risk {item['risk_status']}; evidence {item['evidence']}; additional-purchase eligibility {item['purchase_eligibility']}.")
         st.download_button('Download this reviewed comparison (JSON)', json.dumps(result, indent=2), file_name='reviewed-comparison.json', mime='application/json')
 
 with sources:

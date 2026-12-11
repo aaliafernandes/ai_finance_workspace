@@ -63,7 +63,16 @@ def calculate(overrides=None, rate=None, growth=GROWTH, reserve=RESERVE, dilutio
     return result
 
 
-def portfolio(base, downside, price=PRICE, base_date=DATE, downside_date=DATE, evidence=True, valuation_price=PRICE):
+def portfolio(base, downside, price=PRICE, base_date=DATE, downside_date=DATE, evidence=False, valuation_price=PRICE):
+    """Evaluate each mandate rule; conditional decisions remain possible with caveats.
+
+    `decision_ready` reflects the caller's evidence attestation for a committee
+    decision; it does not independently verify evidence or approve a trade.
+    `purchase_eligibility` separately requires valuation, risk and evidence to pass,
+    as well as available capacity. Unverified evidence defaults to fail closed.
+    """
+    if not isinstance(evidence, bool):
+        raise ValueError('evidence must be explicitly verified or unverified')
     vals = (base, downside, price, valuation_price)
     if not all(math.isfinite(x) for x in vals) or base <= 0 or downside < 0 or price <= 0:
         raise ValueError('invalid values')
@@ -79,10 +88,21 @@ def portfolio(base, downside, price=PRICE, base_date=DATE, downside_date=DATE, e
     breach = current * loss > .005 + 1e-12
     reduction = max(0.0, current - max_weight)
     eligible = margin >= .15 - 1e-12
-    extra = max(0.0, max_weight - current) if eligible else 0.0
+    capacity = max(0.0, max_weight - current)
+    if not eligible or breach:
+        purchase = 'BLOCKED'
+    elif not evidence:
+        purchase = 'UNVERIFIED'
+    elif capacity <= 1e-12:
+        purchase = 'NO_CAPACITY'
+    else:
+        purchase = 'ELIGIBLE'
+    extra = capacity if purchase == 'ELIGIBLE' else 0.0
     return {'margin_of_safety': margin, 'gate': 'PASS' if eligible else 'FAIL',
             'risk_status': 'FAIL' if breach else 'PASS', 'evidence': 'PASS' if evidence else 'UNVERIFIED',
-            'decision_ready': bool(evidence and not breach), 'loss_fraction': loss,
+            'purchase_eligibility': purchase,
+            'committee_decision_readiness': 'EVIDENCE_DECLARED' if evidence else 'CONDITIONAL',
+            'decision_ready': evidence, 'loss_fraction': loss,
             'existing_loss_dollars': 10_000_000 * current * loss, 'risk_cap': risk_cap,
             'max_weight': max_weight, 'additional_weight': extra, 'reduction_weight': reduction,
             'additional_dollars': extra * 10_000_000, 'reduction_dollars': reduction * 10_000_000}

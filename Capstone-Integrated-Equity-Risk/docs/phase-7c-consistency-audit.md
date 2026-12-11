@@ -1,0 +1,20 @@
+# Phase 7C — documentation and consistency audit
+
+Reviewed December 10, 2026. This is a partial audit of existing materials, not a claim that the submission package is finished. The source assignment and student checklist were checked again on that date: [capstone](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/capstone-integrated-financial-analysis-system.md), [major-project checklist](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md).
+
+**Later status:** The memo and launch post have since been written and approved, and the user selected the conditional investment action, REVISE disposition and reversal triggers. The table below preserves findings from the earlier review; current validation and outstanding checks are in [validation and AI use](validation-and-ai-use.md) and [the acceptance checklist](acceptance-checklist.md).
+
+| Item | Finding, correction or outstanding work |
+| --- | --- |
+| AI and ownership statements | README, app, memo, launch draft and validation record name ChatGPT and other AI assistance. The recordings need accurate opening statements and user review. |
+| Clean run | Same-machine local clone at `a723f1e92b0ede8421744a5504ba720eb4767d2a`: Python 3.13.17, pip installation, user-reported pip check, 16 tests, six scripts and user-reported launch with two tabs passed. Port 8502 was independently tied to the clone's venv command. The other tabs/downloads, remote clone, another machine and Python 3.13.15 are not established. Direct dependencies are pinned; transitive dependencies are resolved by pip. The tested snapshot predates these documentation and disclosure edits. |
+| Historical results | The approved reviewed downside baseline is 89.2664310713 USD/share; the locked changed-case result is 89.5061502426 USD/share. The older 90.33 case is not the locked baseline. The original artifact and prediction remain preserved; the application snapshot was committed after the reported experiment. |
+| Constraint and readiness | A known scenario-loss FAIL remains distinct from evidence readiness UNVERIFIED. Verify all future decision-facing materials against the actual baseline and clearly identify any changed scenario. |
+| Sources and lease | Treasury exact historical publication time, price availability evidence, and finance-lease treatment remain limitations. The lease sensitivity is partial and is not a full accounting correction. The user confirmed seven selected checks; these do not constitute independent verification of every source. |
+| Required written records | `docs/decision-memo.md` and `docs/launch-post.md` were subsequently written and approved. `docs/validation-and-ai-use.md` consolidates actual evidence and requires final submission review. The post-run financial diagnosis is labeled AI-assisted. |
+| Recordings and manifest | Three final videos, matching transcripts, actual titles, durations, timestamp indices, links and verified access are not established. Capstone limits are 6, 10 and 8 minutes; Video 3 opens with a live system. The launch post and AI file/function pointer belong in the manifest. Verify actual Brightspace rows and access; attach the same Markdown files. Editions A and B are not submitted. |
+| Current vs historical status | README and checklist stale clean-run/prediction statements corrected. Earlier phase logs preserve time-specific history; read with later supersession and do not present old statuses as current. A final pass across all finished deliverables is still required. |
+
+After updating the app's AI disclosure, the assistant ran the 16-test suite against the working project using the clean clone's Python 3.13.17 environment; all passed. The clean-clone browser inspection was performed on the earlier snapshot, so it did not inspect this later wording change.
+
+The two-part committee recommendation and reversal triggers were subsequently selected by the user. Remaining human actions include review of final first-person statements, recordings and access confirmations; no unperformed action is implied by that selection.

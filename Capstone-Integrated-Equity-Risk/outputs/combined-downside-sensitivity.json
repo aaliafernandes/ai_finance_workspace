@@ -1,0 +1,65 @@
+{
+  "scope": "Approved reviewed downside path with simultaneous WACC and terminal ROIC stress; not the locked experiment",
+  "reference_price": 269.05,
+  "base_gate_value_held_fixed": 116.41341732552532,
+  "baseline": {
+    "wacc": 0.09192766875289889,
+    "terminal_roic": 0.15,
+    "terminal_growth": 0.025,
+    "value_per_share": 89.26643107129085,
+    "risk": {
+      "margin_of_safety": -1.3111597114932125,
+      "gate": "FAIL",
+      "risk_status": "FAIL",
+      "evidence": "UNVERIFIED",
+      "purchase_eligibility": "BLOCKED",
+      "committee_decision_readiness": "CONDITIONAL",
+      "decision_ready": false,
+      "loss_fraction": 0.6682162011845721,
+      "existing_loss_dollars": 133643.24023691443,
+      "risk_cap": 0.007482608160556884,
+      "max_weight": 0.007482608160556884,
+      "additional_weight": 0.0,
+      "reduction_weight": 0.012517391839443117,
+      "additional_dollars": 0.0,
+      "reduction_dollars": 125173.91839443117
+    }
+  },
+  "combined_stress": {
+    "wacc": 0.1,
+    "terminal_roic": 0.1,
+    "terminal_growth": 0.025,
+    "reviewed_margin_path": [
+      0.345,
+      0.343,
+      0.34,
+      0.34,
+      0.335
+    ],
+    "value_per_share": 74.74918002080973,
+    "risk": {
+      "margin_of_safety": -1.3111597114932125,
+      "gate": "FAIL",
+      "risk_status": "FAIL",
+      "evidence": "UNVERIFIED",
+      "purchase_eligibility": "BLOCKED",
+      "committee_decision_readiness": "CONDITIONAL",
+      "decision_ready": false,
+      "loss_fraction": 0.7221736479434688,
+      "existing_loss_dollars": 144434.72958869376,
+      "risk_cap": 0.006923542577659101,
+      "max_weight": 0.006923542577659101,
+      "additional_weight": 0.0,
+      "reduction_weight": 0.0130764574223409,
+      "additional_dollars": 0.0,
+      "reduction_dollars": 130764.574223409
+    }
+  },
+  "independent_decimal": {
+    "value_per_share": "74.74918002080976438871649562093082902058",
+    "scenario_loss_usd": "144434.7295886937265276220066003115933688",
+    "max_weight_fraction": "0.006923542577659102466867266967052832268959",
+    "reduction_usd": "130764.5742234089753313273303294716773104"
+  },
+  "validation_scope": "Separate Decimal formulas use engine-generated forecast rows; not independent forecast or source validation."
+}
