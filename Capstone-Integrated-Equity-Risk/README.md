@@ -16,6 +16,8 @@ This system connects an Apple valuation and evidence-reviewed downside scenario 
 - [Launch post](docs/launch-post.md) — the project story and what I learned.
 - [Submission manifest](docs/submission-manifest.md) — locations, recording requirements and access status.
 
+My recorded presentations and supplied cleaned transcripts are: [Video 1 — Developing the System with AI (5:25)](https://youtu.be/eoN507glLWo?si=phjlBB6inLyL196t), [Video 2 — Technical Architecture and Validation (10:27)](https://youtu.be/MVlSypy9-Wo?si=l-PmN8Ivh5hWe7vf), and [Video 3 — Investment Committee Presentation (6:06)](https://youtu.be/5KvN2P4KDjU?si=VQVbTvl-JFZ2t_5E). The [manifest](docs/submission-manifest.md) links the transcripts and explains unverified corrections and access. Video 2 exceeds its 10:00 limit by 27 seconds.
+
 For supporting evidence, see the [mandate](docs/mandate.md), [source manifest](docs/source-manifest.md), [AI comparison](docs/ai-comparison-record.md), [locked experiment](validation/locked-changed-input-post-experiment.md) and [combined sensitivity](validation/combined-downside-sensitivity.md). `docs/` also retains clearly labeled earlier planning and audit history; the primary records above are the starting point. Source extracts and model outputs are in `data/` and `outputs/`, application code in `app/` and `src/`, tests in `tests/`, and supporting checks in `validation/`.
 
 The five-year investment horizon is distinct from the immediate hypothetical repricing to downside intrinsic value. I selected a zero cash scenario return.
